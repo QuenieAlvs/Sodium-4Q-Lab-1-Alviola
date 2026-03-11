@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html>
+
+<head>
+    <title>check-out_Calculator</title>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="user" content="Shop">
+
+</head>
+
+<body>
+
+    <h1>Good day! Check your total</h1>
+    <form name="check-out_Calculator" action="checkout.html" onsubmit="return validateForm()">
+        <label for="buyer"> Name of buyer: </label>
+        <input type="text" name="buyer" id="buyer" required>
+
+        <br><br>
+
+        <label for="tomatoKetchup">Quantity of Tomato Ketchup:</label>
+        <input type="number" name="tomatoKetchup" id="tomatoKetchup" required min="0" step="1">
+
+        <br><br>
+
+        <label for="bananaKetchup">Quantity of Banana Ketchup:</label>
+        <input type="number" name="bananaKetchup" id="bananaKetchup" required min="0" step="1">
+
+        <br><br>
+
+        <label for="payMoney">Input amount of money to PAY:</label>
+        <input type="number" name="payMoney" id="payMoney" required>
+
+        <br><br>
+
+        <button type="submit">SUBMIT</button>
+        <button type="reset">RESET</button>
+
+    </form>
+
+    <script src="script.js"></script>
+
+</body>
+
+</qhtml>
